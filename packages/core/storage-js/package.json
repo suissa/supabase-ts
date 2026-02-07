@@ -42,7 +42,7 @@
   "devDependencies": {
     "form-data": "^4.0.0",
     "ts-loader": "^9.4.2",
-    "webpack": "^5.75.0",
+    "webpack": "^5.105.0",
     "webpack-cli": "^5.0.1"
   },
   "jsdelivr": "dist/umd/supabase.js",
